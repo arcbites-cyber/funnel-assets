@@ -799,6 +799,16 @@
   letter-spacing:.2px; white-space:nowrap; text-transform:uppercase; }:where(#nailmend-za-sp-root) .cvh-help-ag{ display:flex; align-items:center; justify-content:center; gap:12px; margin:10px 0 4px; }:where(#nailmend-za-sp-root) img.cvh-help-ph{ width:64px !important; height:64px !important; max-width:none !important; border-radius:50%; object-fit:cover; flex:0 0 64px; }:where(#nailmend-za-sp-root) .cvh-help-ag span{ display:flex; flex-direction:column; text-align:left; line-height:1.3; }:where(#nailmend-za-sp-root) .cvh-help-ag b{ font-size:18px; color:#15191c; }:where(#nailmend-za-sp-root) .cvh-help-ag i{ font-style:normal; font-size:16px; color:#4A555E; }:where(#nailmend-za-sp-root) .cvh-help p.cvh-help-g{ margin-top:8px; font-size:16px; font-weight:700; color:#1d8348; }:where(#nailmend-za-sp-root) .cvh-help p.cvh-help-g::before{ content:"\2714\FE0E  "; }:where(#nailmend-za-sp-root) .cvh-rc-big img.cvh-rc-img{ object-fit:contain !important; max-width:420px !important; margin:0 auto 10px !important; }:where(#nailmend-za-sp-root) .cvh-rvs{ display:flex; flex-direction:column; gap:12px; width:100%; }
 #nailmend-za-sp-root > section{margin-left:auto;margin-right:auto}
 
+
+#nailmend-za-sp-root :is(.el-367866 p, .el-367866 strong, .el-368524 p, .el-475145 p, .el-475145 strong, .el-516147 p, .el-516147 strong, .el-615226 p){ font-size:14px !important; line-height:1.30 !important; }
+#nailmend-za-sp-root :is(.el-216904 p){ color:#757575 !important; }
+#nailmend-za-sp-root :is(.el-367866 strong, .el-475145 strong, .el-516147 strong){ color:#ed0c0c !important; }
+
+
+#nailmend-za-sp-root :is(.el-367866 p, .el-367866 strong, .el-368524 p, .el-475145 p, .el-475145 strong, .el-516147 p, .el-516147 strong, .el-615226 p){ font-size:14px !important; line-height:1.30 !important; }
+#nailmend-za-sp-root :is(.el-216904 p){ color:#757575 !important; }
+#nailmend-za-sp-root :is(.el-367866 strong, .el-475145 strong, .el-516147 strong){ color:#ed0c0c !important; }
+
 body > .main_wrapper_main:has(> main:empty){ height:0 !important; min-height:0 !important; overflow:hidden !important; }
 body > .main_wrapper_main:has(> main:empty) > main{ min-height:0 !important; height:0 !important; }
 body > .main_wrapper_main:empty{ height:0 !important; min-height:0 !important; }
