@@ -803,7 +803,7 @@
 
 
 #nervovida-br-art-root :is(.el-138019 span, .el-229835 span, .el-329872 span, .el-483385 span, .el-675279 span, .el-768895 span, .el-845847 span){ font-size:18px !important; line-height:1.50 !important; }
-#nervovida-br-art-root :is(.el-138019 strong, .el-193769 b, .el-193769 div, .el-229835 strong, .el-329872 strong, .el-483385 strong, .el-675279 strong, .el-768895 strong, .el-845847 strong){ font-size:17px !important; line-height:1.30 !important; font-weight:700 !important; }
+#nervovida-br-art-root :is(.el-138019 strong, .el-229835 strong, .el-329872 strong, .el-483385 strong, .el-675279 strong, .el-768895 strong, .el-845847 strong){ font-size:17px !important; line-height:1.30 !important; font-weight:700 !important; }
 #nervovida-br-art-root :is(.el-148584 p, .el-148584 strong, .el-3921 p, .el-3921 strong, .el-404012 p, .el-469554 p, .el-535218 p, .el-535218 strong, .el-572050 p, .el-572050 strong, .el-646441 p, .el-65016 p, .el-66467 p, .el-789217 p, .el-83789 p, .el-83789 strong, .el-885552 p, .el-934383 p, .el-934383 strong, .el-998105 p){ line-height:1.50 !important; }
 
 body > .main_wrapper_main:has(> main:empty){ height:0 !important; min-height:0 !important; overflow:hidden !important; }
