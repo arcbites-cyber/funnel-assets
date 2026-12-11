@@ -203,9 +203,9 @@
 #musfri-se-art-root > section{margin-left:auto;margin-right:auto}
 
 
-#ratofora-br-art-root :is(.el-223228 div, .el-514891 b){ font-size:17px !important; line-height:1.30 !important; font-weight:700 !important; }
-#ratofora-br-art-root :is(.el-393784 p, .el-53566 em, .el-53566 p, .el-538631 em, .el-538631 p, .el-538631 strong, .el-712032 em, .el-712032 p, .el-712032 strong, .el-728694 em, .el-728694 p, .el-972156 em, .el-972156 p){ font-size:18px !important; line-height:1.50 !important; }
-#ratofora-br-art-root :is(.el-439334 strong){ line-height:1.50 !important; }
+#musfri-se-art-root :is(.el-223228 div, .el-514891 b){ font-size:17px !important; line-height:1.30 !important; font-weight:700 !important; }
+#musfri-se-art-root :is(.el-393784 p, .el-53566 em, .el-53566 p, .el-538631 em, .el-538631 p, .el-538631 strong, .el-712032 em, .el-712032 p, .el-712032 strong, .el-728694 em, .el-728694 p, .el-972156 em, .el-972156 p){ font-size:18px !important; line-height:1.50 !important; }
+#musfri-se-art-root :is(.el-439334 strong){ line-height:1.50 !important; }
 
 body > .main_wrapper_main:has(> main:empty){ height:0 !important; min-height:0 !important; overflow:hidden !important; }
 body > .main_wrapper_main:has(> main:empty) > main{ min-height:0 !important; height:0 !important; }
