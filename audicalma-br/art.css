@@ -339,11 +339,9 @@
 
 
 #audicalma-br-art-root :is(.el-142979 p, .el-142979 strong, .el-239856 p, .el-393144 p, .el-393144 strong, .el-41680 p, .el-492362 p, .el-492362 strong, .el-556504 p, .el-556504 strong, .el-570744 p, .el-570744 strong, .el-616790 p, .el-637111 p, .el-787399 strong){ line-height:1.50 !important; }
-#audicalma-br-art-root :is(.el-643515 div){ font-size:18px !important; line-height:1.50 !important; }
 
 
 #audicalma-br-art-root :is(.el-142979 p, .el-142979 strong, .el-239856 p, .el-393144 p, .el-393144 strong, .el-41680 p, .el-492362 p, .el-492362 strong, .el-556504 p, .el-556504 strong, .el-570744 p, .el-570744 strong, .el-616790 p, .el-637111 p, .el-787399 strong){ line-height:1.50 !important; }
-#audicalma-br-art-root :is(.el-643515 div){ font-size:18px !important; line-height:1.50 !important; }
 #audicalma-br-art-root :is(.el-648843 p){ font-size:14px !important; line-height:1.30 !important; }
 
 body > .main_wrapper_main:has(> main:empty){ height:0 !important; min-height:0 !important; overflow:hidden !important; }
