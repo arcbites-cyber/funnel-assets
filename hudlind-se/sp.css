@@ -1491,6 +1491,18 @@
   letter-spacing:.2px; white-space:nowrap; text-transform:uppercase; font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif; }
 #hudlind-se-sp-root > section{margin-left:auto;margin-right:auto}
 
+
+#hudlind-se-sp-root :is(.el-143589 div.faq-title, .el-600319 p, .el-974824 div.faq-title){ font-size:18px !important; line-height:1.50 !important; }
+#hudlind-se-sp-root :is(.el-216904 p, .el-338016 p, .el-338016 span, .el-338016 strong, .el-367866 p, .el-367866 strong, .el-368524 u, .el-38397 p, .el-475145 p, .el-475145 strong, .el-516147 p, .el-516147 strong, .el-615226 u, .el-893442 p){ font-size:14px !important; line-height:1.30 !important; }
+#hudlind-se-sp-root :is(.el-600319 strong){ font-size:17px !important; line-height:1.30 !important; font-weight:700 !important; }
+#hudlind-se-sp-root :is(.el-216904 p){ color:#757575 !important; }
+
+
+#hudlind-se-sp-root :is(.el-143589 div.faq-title, .el-600319 p, .el-974824 div.faq-title){ font-size:18px !important; line-height:1.50 !important; }
+#hudlind-se-sp-root :is(.el-338016 span, .el-367866 p, .el-367866 strong, .el-368524 u, .el-475145 p, .el-475145 strong, .el-516147 p, .el-516147 strong){ font-size:14px !important; line-height:1.30 !important; }
+#hudlind-se-sp-root :is(.el-600319 strong){ font-size:17px !important; line-height:1.30 !important; font-weight:700 !important; }
+#hudlind-se-sp-root :is(.el-216904 p){ color:#757575 !important; }
+
 body > .main_wrapper_main:has(> main:empty){ height:0 !important; min-height:0 !important; overflow:hidden !important; }
 body > .main_wrapper_main:has(> main:empty) > main{ min-height:0 !important; height:0 !important; }
 body > .main_wrapper_main:empty{ height:0 !important; min-height:0 !important; }
