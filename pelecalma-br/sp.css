@@ -1699,6 +1699,24 @@
              padding:3px 9px; border-radius:999px; white-space:nowrap; margin-top:5px; }:where(#pelecalma-br-sp-root) .pcm-paylabel{ text-align:center; font-size:15px; font-weight:600; color:var(--muted); margin:12px 0 6px; }
 #pelecalma-br-sp-root > section{margin-left:auto;margin-right:auto}
 
+
+#pelecalma-br-sp-root :is(.el-106640 strong, .el-297177 strong, .el-362073 strong, .el-39340 a, .el-600319 strong){ font-size:17px !important; line-height:1.30 !important; font-weight:700 !important; }
+#pelecalma-br-sp-root :is(.el-143589 div.faq-title, .el-974824 div.faq-title){ line-height:1.50 !important; }
+#pelecalma-br-sp-root :is(.el-180310 strong, .el-209485 p, .el-209485 strong, .el-216904 p, .el-338016 p, .el-338016 span, .el-338016 strong, .el-367866 p, .el-367866 strong, .el-368524 u, .el-38397 p, .el-475145 p, .el-475145 strong, .el-516147 p, .el-516147 strong, .el-615226 u, .el-736441 p, .el-736441 strong, .el-893442 p){ font-size:14px !important; line-height:1.30 !important; }
+#pelecalma-br-sp-root :is(.el-600319 p){ font-size:18px !important; line-height:1.50 !important; }
+#pelecalma-br-sp-root :is(.el-216904 p){ color:#757575 !important; }
+#pelecalma-br-sp-root :is(.el-379310 s){ color:#767676 !important; }
+#pelecalma-br-sp-root :is(.el-144539){ background-color:#ed0c0c !important; background-image:none !important; }
+
+
+#pelecalma-br-sp-root :is(.el-106640 strong, .el-297177 strong, .el-362073 strong, .el-39340 a, .el-600319 strong){ font-size:17px !important; line-height:1.30 !important; font-weight:700 !important; }
+#pelecalma-br-sp-root :is(.el-143589 div.faq-title, .el-974824 div.faq-title){ line-height:1.50 !important; }
+#pelecalma-br-sp-root :is(.el-178259 p, .el-21962 p, .el-283999 p, .el-600319 p){ font-size:18px !important; line-height:1.50 !important; }
+#pelecalma-br-sp-root :is(.el-180310 strong, .el-209485 p, .el-209485 strong, .el-338016 span, .el-367866 p, .el-367866 strong, .el-368524 u, .el-475145 p, .el-475145 strong, .el-516147 p, .el-516147 strong){ font-size:14px !important; line-height:1.30 !important; }
+#pelecalma-br-sp-root :is(.el-216904 p){ color:#757575 !important; }
+#pelecalma-br-sp-root :is(.el-379310 s){ color:#767676 !important; }
+#pelecalma-br-sp-root :is(.el-144539){ background-color:#ed0c0c !important; background-image:none !important; }
+
 body > .main_wrapper_main:has(> main:empty){ height:0 !important; min-height:0 !important; overflow:hidden !important; }
 body > .main_wrapper_main:has(> main:empty) > main{ min-height:0 !important; height:0 !important; }
 body > .main_wrapper_main:empty{ height:0 !important; min-height:0 !important; }
