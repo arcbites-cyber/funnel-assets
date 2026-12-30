@@ -1424,11 +1424,9 @@
 
 #pelecalma-br-art-root :is(.el-440870 p, .el-440870 span, .el-440870 strong){ font-size:14px !important; line-height:1.30 !important; }
 #pelecalma-br-art-root :is(.el-556504 p, .el-556504 strong){ line-height:1.50 !important; }
-#pelecalma-br-art-root :is(.el-643515 div){ font-size:17px !important; line-height:1.30 !important; font-weight:700 !important; }
 
 
 #pelecalma-br-art-root :is(.el-556504 p, .el-556504 strong){ line-height:1.50 !important; }
-#pelecalma-br-art-root :is(.el-643515 div){ font-size:17px !important; line-height:1.30 !important; font-weight:700 !important; }
 
 body > .main_wrapper_main:has(> main:empty){ height:0 !important; min-height:0 !important; overflow:hidden !important; }
 body > .main_wrapper_main:has(> main:empty) > main{ min-height:0 !important; height:0 !important; }
