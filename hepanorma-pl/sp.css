@@ -1249,14 +1249,17 @@
 #hepanorma-pl-sp-root#hepanorma-pl-sp-root .container.el-48256{ margin-bottom:clamp(10px, (100vw - 767px) * 999, 40px) !important; }
 #hepanorma-pl-sp-root#hepanorma-pl-sp-root .container.el-354068{ padding-top:clamp(6px, (100vw - 767px) * 999, 20px) !important; }
 
-#hepanorma-pl-sp-root#hepanorma-pl-sp-root .hpv-card{ column-gap:clamp(10px, (100vw - 767px) * 999, 13px) !important; padding-left:clamp(12px, (100vw - 767px) * 999, 14px) !important; padding-right:clamp(12px, (100vw - 767px) * 999, 14px) !important; }
-#hepanorma-pl-sp-root#hepanorma-pl-sp-root .hpv-card .hpv-thumb{ width:clamp(72px, (100vw - 767px) * 999, 100%) !important; height:auto !important; flex-shrink:0 !important; }
+#hepanorma-pl-sp-root#hepanorma-pl-sp-root .hpv-card{ column-gap:clamp(8px, (100vw - 767px) * 999, 13px) !important; padding-left:clamp(8px, (100vw - 767px) * 999, 14px) !important; padding-right:clamp(8px, (100vw - 767px) * 999, 14px) !important; }
+#hepanorma-pl-sp-root#hepanorma-pl-sp-root .hpv-card .hpv-thumb{ width:clamp(56px, (100vw - 767px) * 999, 100%) !important; height:auto !important; flex-shrink:0 !important; }
 
 #hepanorma-pl-sp-root#hepanorma-pl-sp-root .el-615352{ padding-left:5px !important; box-sizing:border-box !important; }
 
 #hepanorma-pl-sp-root#hepanorma-pl-sp-root img.hpv-hero-img{ outline:2px solid #E3E8EA !important; outline-offset:-2px !important; }
 
 #hepanorma-pl-sp-root#hepanorma-pl-sp-root .el-600319 p:first-child :is(span, strong){ font-size:16px !important; }
+
+#hepanorma-pl-sp-root#hepanorma-pl-sp-root .hpv-card .hpv-sub{ letter-spacing:clamp(-0.3px, (100vw - 767px) * 999, 0px) !important; }
+#hepanorma-pl-sp-root#hepanorma-pl-sp-root .hpv-card .hpv-econ{ letter-spacing:clamp(-0.3px, (100vw - 767px) * 999, 0px) !important; max-width:100% !important; box-sizing:border-box !important; flex-wrap:wrap !important; white-space:normal !important; }
 
 body > .main_wrapper_main:has(> main:empty){ height:0 !important; min-height:0 !important; overflow:hidden !important; }
 body > .main_wrapper_main:has(> main:empty) > main{ min-height:0 !important; height:0 !important; }
